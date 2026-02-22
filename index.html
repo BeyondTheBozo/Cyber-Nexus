@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Nexus</title>
+    <meta name="description" content="Cyber Nexus - A top global cybersecurity club focused on learning, competitions, and community.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <img src="images/logo.png" alt="Cyber Nexus logo" class="hero-logo">
+            <h1 class="hero-title">Cyber Nexus</h1>
+            <p class="hero-tagline">Securing the Future, One Byte at a Time</p>
+            <p class="hero-desc">We are a premier cybersecurity club dedicated to advancing skills through practical challenges, research, and community collaboration.</p>
+            <div class="hero-ctas">
+                <a href="https://ctf.cybernexus.me" class="btn btn-primary">Join Our CTF</a>
+                <a href="#contact" class="btn btn-secondary">Get Involved</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section mission" id="mission">
+            <div class="container">
+                <h2 class="section-title">Our Mission</h2>
+                <ul class="mission-list">
+                    <li><strong>Learning:</strong> Foster an environment of continuous learning and skill development in offensive and defensive security.</li>
+                    <li><strong>Competitions:</strong> Field competitive teams in global Capture The Flag (CTF) events and cyber defense competitions.</li>
+                    <li><strong>Community:</strong> Build a strong network of cybersecurity professionals, enthusiasts, and students.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section achievements" id="achievements">
+            <div class="container">
+                <h2 class="section-title">Achievements</h2>
+                <div class="achievements-grid">
+                    <div class="badge-box">
+                        <span class="badge-icon">🏆</span>
+                        <h3>CTF Wins</h3>
+                        <p>Top 10 placements in major global CTFs.</p>
+                    </div>
+                    <div class="badge-box">
+                        <span class="badge-icon">🛠️</span>
+                        <h3>Workshops</h3>
+                        <p>Over 50+ technical workshops conducted.</p>
+                    </div>
+                    <div class="badge-box">
+                        <span class="badge-icon">📂</span>
+                        <h3>Open Projects</h3>
+                        <p>Contributors to renowned open-source security tools.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section team" id="team">
+            <div class="container">
+                <h2 class="section-title">Core Team</h2>
+                <div class="team-grid">
+                    <article class="team-card" onclick="openModal('modal-team-1')" tabindex="0" onkeypress="if(event.key === 'Enter') openModal('modal-team-1')">
+                        <img src="images/team-1.jpg" alt="Team Member Alice Smith" class="team-img">
+                        <h3 class="team-name">Alice Smith</h3>
+                        <p class="team-role">President</p>
+                        <p class="team-short-bio">Reverse engineering specialist.</p>
+                    </article>
+                    <article class="team-card" onclick="openModal('modal-team-2')" tabindex="0" onkeypress="if(event.key === 'Enter') openModal('modal-team-2')">
+                        <img src="images/team-2.jpg" alt="Team Member Bob Jones" class="team-img">
+                        <h3 class="team-name">Bob Jones</h3>
+                        <p class="team-role">VP of CTF</p>
+                        <p class="team-short-bio">Web exploitation and cryptanalysis guru.</p>
+                    </article>
+                    <article class="team-card" onclick="openModal('modal-team-3')" tabindex="0" onkeypress="if(event.key === 'Enter') openModal('modal-team-3')">
+                        <img src="images/team-3.jpg" alt="Team Member Charlie Doe" class="team-img">
+                        <h3 class="team-name">Charlie Doe</h3>
+                        <p class="team-role">Workshop Lead</p>
+                        <p class="team-short-bio">Passionate educator and malware analyst.</p>
+                    </article>
+                    <article class="team-card" onclick="openModal('modal-team-4')" tabindex="0" onkeypress="if(event.key === 'Enter') openModal('modal-team-4')">
+                        <img src="images/team-4.jpg" alt="Team Member Diana Prince" class="team-img">
+                        <h3 class="team-name">Diana Prince</h3>
+                        <p class="team-role">Community Manager</p>
+                        <p class="team-short-bio">Building global security connections.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section events" id="events">
+            <div class="container">
+                <h2 class="section-title">Upcoming Events</h2>
+                <div class="events-list">
+                    <div class="event-item">
+                        <div class="event-date">Oct 15, 2024</div>
+                        <div class="event-details">
+                            <h3>Intro to Binary Exploitation</h3>
+                            <p>A hands-on workshop covering buffer overflows and ROP chains.</p>
+                        </div>
+                        <a href="#" class="btn btn-outline" aria-label="RSVP for Intro to Binary Exploitation">RSVP</a>
+                    </div>
+                    <div class="event-item">
+                        <div class="event-date">Nov 02, 2024</div>
+                        <div class="event-details">
+                            <h3>Fall CTF Qualifier</h3>
+                            <p>Internal qualification round for the upcoming international CTF.</p>
+                        </div>
+                        <a href="#" class="btn btn-outline" aria-label="RSVP for Fall CTF Qualifier">RSVP</a>
+                    </div>
+                    <div class="event-item">
+                        <div class="event-date">Dec 10, 2024</div>
+                        <div class="event-details">
+                            <h3>Guest Speaker Panel</h3>
+                            <p>Industry experts discuss real-world incident response.</p>
+                        </div>
+                        <a href="#" class="btn btn-outline" aria-label="RSVP for Guest Speaker Panel">RSVP</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section quick-links" id="links">
+            <div class="container">
+                <h2 class="section-title">Quick Links</h2>
+                <div class="links-grid">
+                    <a href="https://ctf.cybernexus.me" class="link-card">CTF Platform</a>
+                    <a href="#" class="link-card">Join Discord</a>
+                    <a href="#" class="link-card">Telegram Group</a>
+                    <a href="#" class="link-card">GitHub Org</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>Email: <a href="mailto:contact@cybernexus.me">contact@cybernexus.me</a></p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#mission">Mission</a></li>
+                    <li><a href="#team">Team</a></li>
+                    <li><a href="#events">Events</a></li>
+                </ul>
+            </nav>
+            <p class="copyright">&copy; <span id="year"></span> Cyber Nexus. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modals for team -->
+    <div id="modal-container" class="modal-container" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" onclick="closeModal()" aria-label="Close modal">&times;</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const teamData = {
+            'modal-team-1': {
+                name: 'Alice Smith',
+                role: 'President',
+                bio: 'Alice has been leading Cyber Nexus for two years. She specializes in reverse engineering and has spoken at DEF CON. She drives our strategic vision forward.',
+                socials: ['🔗 LinkedIn', '🐦 Twitter']
+            },
+            'modal-team-2': {
+                name: 'Bob Jones',
+                role: 'VP of CTF',
+                bio: 'Bob is the mastermind behind our CTF infrastructure. With a background in competitive web exploitation, he ensures our team is always sharp.',
+                socials: ['🔗 LinkedIn', '💻 GitHub']
+            },
+            'modal-team-3': {
+                name: 'Charlie Doe',
+                role: 'Workshop Lead',
+                bio: 'Charlie loves breaking down complex security concepts. From malware analysis to basic cryptography, he creates accessible content for all members.',
+                socials: ['💻 GitHub', '🐦 Twitter']
+            },
+            'modal-team-4': {
+                name: 'Diana Prince',
+                role: 'Community Manager',
+                bio: 'Diana connects our members with industry professionals. She orchestrates our events and ensures Cyber Nexus maintains a welcoming, inclusive environment.',
+                socials: ['🔗 LinkedIn']
+            }
+        };
+
+        const modalContainer = document.getElementById('modal-container');
+        const modalBody = document.getElementById('modal-body');
+
+        function openModal(id) {
+            const data = teamData[id];
+            if (!data) return;
+            
+            modalBody.innerHTML = `
+                <h3 id="modal-title">${data.name}</h3>
+                <p class="modal-role">${data.role}</p>
+                <div class="modal-divider"></div>
+                <p>${data.bio}</p>
+                <div class="modal-socials">
+                    ${data.socials.map(s => \`<a href="#" class="social-link">\${s}</a>\`).join('')}
+                </div>
+            `;
+            
+            modalContainer.classList.add('active');
+            modalContainer.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+            
+            // Focus trap for accessibility
+            setTimeout(() => {
+                document.querySelector('.modal-close').focus();
+            }, 50);
+        }
+
+        function closeModal() {
+            modalContainer.classList.remove('active');
+            modalContainer.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        // Close on background click
+        modalContainer.addEventListener('click', (e) => {
+            if (e.target === modalContainer) {
+                closeModal();
+            }
+        });
+        
+        // Close on escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modalContainer.classList.contains('active')) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
